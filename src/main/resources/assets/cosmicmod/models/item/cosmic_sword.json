@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "cosmicmod:item/cosmic_sword"
+  }
+}
